@@ -1,7 +1,9 @@
-require("dotenv").config();
+import dotenv from "dotenv";
 const app = require("./app");
 const env = require("./config/env");
 const db = require("./config/db");
+
+dotenv.config();
 
 async function startServer() {
   try {
